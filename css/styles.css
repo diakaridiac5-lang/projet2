@@ -1,0 +1,150 @@
+/* Styles modernes pour Délice BKO */
+:root{
+  --red:#e53935;
+  --yellow:#ffca28;
+  --bg:#fff7f6;
+  --muted:#6b6b6b;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{font-family:'Poppins',system-ui,Segoe UI,Arial; margin:0;background:var(--bg);color:#222}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.site-header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem;position:relative}
+.logo{color:var(--red);margin:0;font-weight:700}
+.site-logo{height:56px;display:block}
+/* header-family removed */
+.header-right{display:flex;align-items:center;gap:1rem}
+.main-nav{display:flex;gap:1rem;align-items:center}
+.main-nav a{color:#111;text-decoration:none;font-weight:600;padding:.25rem .4rem;border-radius:8px;transition:background .12s}
+.main-nav a:hover{background:var(--yellow);color:var(--red)}
+.cart-toggle{background:var(--yellow);border:0;padding:.6rem .9rem;border-radius:999px;cursor:pointer}
+
+.hero{padding:3rem 0;background:linear-gradient(90deg,#fff 0%, rgba(255,230,230,0.6)100%)}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-title{font-size:2.6rem;margin:0;color:var(--red)}
+.hero-sub{margin:.5rem 0 1.2rem;color:var(--muted);font-weight:500}
+.hero-image{width:360px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.hero-cta .btn{margin-right:.6rem}
+/* New style for the family image in the hero section */
+.hero-family-image {
+  width: 400px; /* Adjust width as needed */
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+}
+
+.section-title{font-size:1.4rem;color:#111;margin-bottom:1rem}
+.category-title{font-size:1.1rem;margin:0 0 .6rem;color:#333}
+.menu-categories{display:flex;flex-direction:column;gap:2.5rem}
+.menu-categories .category .cards{margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.06);display:flex;flex-direction:column;transition:transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease}
+.card:hover{transform:translateY(-10px);background-color:#fffdf2;box-shadow:0 15px 35px rgba(229,57,53,0.12)}
+.card img{width:100%;height:500px;object-fit:cover}
+.card-media{display:flex;gap:1rem;align-items:flex-start;padding:0}
+.card-media .burger-main{flex:1;height:500px;border-radius:0}
+.burger-coke{width:160px;height:280px;object-fit:cover;border-radius:12px}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.6rem;min-height:180px}
+.card-body h4{margin:0;font-size:1.2rem}
+.price{color:var(--red);font-weight:700}
+.card-actions{margin-top:auto;display:flex;gap:.6rem;align-items:center}
+
+.btn{border:0;padding:.6rem 1rem;border-radius:999px;cursor:pointer;transition:transform .12s ease,box-shadow .12s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--red);color:#fff}
+.btn-ghost{background:transparent;border:2px solid rgba(0,0,0,.06);color:#111}
+.btn-add{background:linear-gradient(90deg,var(--yellow),#ffd24d);color:#111}
+.small{padding:.4rem .7rem;border-radius:10px}
+
+.cart{position:fixed;right:18px;top:80px;width:320px;background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.12);padding:1rem;display:none}
+.cart-inner h4{margin:0 0 .6rem}
+.cart-items{list-style:none;padding:0;margin:0;max-height:280px;overflow:auto}
+.cart-items li{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid #f2f2f2}
+.cart-footer{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem}
+
+.site-footer{padding:1.2rem 0;text-align:center;color:var(--muted);margin-top:3rem}
+
+.site-footer .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.site-footer .social-icons{display:flex;gap:.6rem;align-items:center}
+.site-footer .social-icons a{display:inline-flex;align-items:center;justify-content:center}
+.site-footer .social-icons img{width:28px;height:28px;display:block;opacity:0.95;transition:opacity .12s,transform .12s}
+.site-footer .social-icons a:hover img{opacity:1;transform:translateY(-2px)}
+
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{flex-direction:column-reverse;text-align:center}
+  .hero-image{width:90%}
+  .cart{right:10px;left:10px;bottom:10px;top:auto;width:auto}
+  .hero-family-image {
+    width: 90%; /* Make it take more width on smaller screens */
+    margin-top: 1.5rem; /* Add some space from the text */
+  }
+  .main-nav{display:none}
+  .card-media{flex-direction:column}
+  .card img{height:400px}
+  .card-media .burger-main{height:400px}
+  .burger-coke{width:140px;height:220px}
+  .drink-images img{height:300px}
+}
+@media (max-width:560px){
+  .cards{grid-template-columns:1fr}
+  .hero-title{font-size:2rem}
+}
+
+@media (max-width:700px){
+  .site-footer .footer-inner{flex-direction:column;gap:.5rem;text-align:center}
+}
+
+@media (max-width:900px){
+  .site-logo{height:48px}
+}
+
+/* Contact section */
+.contact{padding:2rem 0;background:linear-gradient(180deg, rgba(255,247,246,0.6), transparent)}
+.contact-inner{display:flex;gap:1.2rem;align-items:center}
+.contact-item{margin:0;color:#333;font-weight:600}
+.contact a{color:var(--red);text-decoration:none}
+.contact .btn{padding:.45rem .75rem}
+@media (max-width:700px){
+  .contact-inner{flex-direction:column;align-items:flex-start}
+}
+
+/* Services section */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.service-card{background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 20px rgba(0,0,0,.06);transition:transform 0.3s ease, box-shadow 0.3s ease}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 15px 30px rgba(0,0,0,0.1)}
+.service-card img{width:100%;height:150px;object-fit:cover}
+.service-body{padding:1rem;display:flex;flex-direction:column;gap:.6rem}
+.service-actions{margin-top:auto;display:flex;gap:.6rem}
+.service-card.highlight{border:3px solid rgba(229,57,53,.08);background:linear-gradient(180deg,#fff7f6, #fff)}
+.service-card .price{color:var(--red);font-weight:800}
+
+/* Loyalty card visual */
+.loyalty-card{height:150px;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(135deg,var(--red),var(--yellow));color:#1b1b1b}
+.loyalty-top{padding:.5rem 1rem;display:flex;justify-content:flex-end}
+.loyalty-logo{background:rgba(255,255,255,0.9);padding:.25rem .6rem;border-radius:999px;font-weight:700;color:var(--red)}
+.loyalty-body{padding:0.6rem 1rem;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.loyalty-name{font-weight:700;font-size:1.05rem;color:#2b2b2b}
+.loyalty-addr,.loyalty-phone{font-size:.95rem;color:#2b2b2b;opacity:0.95}
+
+
+@media (max-width:900px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .services-grid{grid-template-columns:1fr}
+}
+
+/* Offer images (three thumbnails) */
+.drink-images{display:flex;gap:.5rem}
+.drink-images img{flex:1 1 0;width:100%;height:300px;object-fit:cover;border-radius:12px}
+
+.offer-images{display:flex;gap:.5rem;padding:.6rem}
+.offer-images img{flex:1 1 0;border-radius:8px;height:120px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+@media (max-width:560px){
+  .offer-images img{height:90px}
+}
+@media (max-width:900px){
+  .drink-images img{height:360px}
+}
